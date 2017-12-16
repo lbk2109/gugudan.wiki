@@ -13,17 +13,18 @@
 ### 힌트
 * 사용자가 입력한 값을 문자열(String)로 받는다.
 ```
-Scanner scanner = new Scanner(System.in);
-String inputValue = scanner.nextLine();
+Scanner sc = new Scanner(System.in);
+String inputValue = sc.nextLine(); //요기는 더 학습필요
+sc.close();     
 ```
 * 사용자가 입력한 값을 쉼표(,)를 기준으로 분리한다.
 ```
-String[] splitedValue = inputValue.split(",");
+String[] spritvalue = inputValue.split(",");
 ```
 * 쉼표를 기준으로 분리한 문자열을 숫자로 변환한다.
 ```
-int first = Integer.parseInt(splitedValue[0]);
-int second = Integer.parseInt(splitedValue[1]);
+int first = Integer.parseInt(spritvalue[0]);
+int last  = Integer.parseInt(spritvalue[1]);
 ```
 * 2중으로 반복문(for 또는 while)을 실행해 곱셈 결과를 화면에 출력한다.
 
